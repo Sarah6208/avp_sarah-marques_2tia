@@ -1,58 +1,38 @@
 {
-<<<<<<< HEAD
   "name": "catalogo-racas-cachorro",
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:deploy": "prisma migrate deploy",
     "prisma:seed": "prisma db seed",
-    "prisma:studio": "prisma studio"
+    "prisma:studio": "prisma studio",
+    "test": "node --test"
   },
   "dependencies": {
-    "@prisma/client": "^6.16.0",
-    "dotenv": "^16.4.7",
-    "express": "^5.1.0",
-    "swagger-jsdoc": "^6.2.8",
-    "swagger-ui-express": "^5.0.1"
+    "@prisma/client": "6.16.0",
+    "bcrypt": "6.0.0",
+    "dotenv": "16.4.7",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.2",
+    "swagger-jsdoc": "6.2.8",
+    "swagger-ui-express": "5.0.1"
   },
   "devDependencies": {
-    "nodemon": "^3.1.10",
-    "prisma": "^6.16.0"
+    "nodemon": "3.1.10",
+    "prisma": "6.16.0"
+  },
+  "allowScripts": {
+    "@prisma/client@6.16.0": true,
+    "prisma@6.16.0": true,
+    "@prisma/engines@6.16.0": true
   }
-=======
-  "dependencies": {
-    "dotenv": "^18.0.4",
-    "express": "^5.2.1",
-    "swagger-jsdoc": "^6.3.0",
-    "swagger-ui-express": "^5.0.1"
-  },
-  "name": "avp_sarah-marques_2tia",
-  "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
-  "devDependencies": {
-    "prisma": "^7.10.1"
-  },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Sarah6208/avp_sarah-marques_2tia.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/Sarah6208/avp_sarah-marques_2tia/issues"
-  },
-  "homepage": "https://github.com/Sarah6208/avp_sarah-marques_2tia#readme"
->>>>>>> 1a6cbc05290697039bc880bb57d1c4abfbabd3e5
 }

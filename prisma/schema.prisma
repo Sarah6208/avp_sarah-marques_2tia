@@ -4,17 +4,26 @@ generator client {
 
 datasource db {
   provider = "mysql"
+  url      = env("DATABASE_URL")
 }
 
 model Raca {
   id           Int    @id @default(autoincrement())
-  nome         String   @db.VarChar(50)
-  origem       String   @db.VarChar(100)
-  porte        String   @db.VarChar(20)
-  temperamento String   @db.VarChar(200)
-  senhaHash    String   @db.VarChar(255) 
-  created      DateTime @default(now())
-  updated      DateTime @updatedAt
+  nome         String @db.VarChar(191)
+  origem       String @db.VarChar(191)
+  porte        String @db.VarChar(191)
+  temperamento String @db.VarChar(191)
 
-  @@map("raca")
+  @@map("Raca")
+}
+
+model Usuario {
+  id        Int      @id @default(autoincrement())
+  nome      String   @db.VarChar(100)
+  email     String   @unique @db.VarChar(191)
+  senhaHash String   @db.VarChar(255)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("Usuario")
 }
