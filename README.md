@@ -35,6 +35,16 @@ API REST em Node.js, Express e Prisma, com banco de dados MySQL.
 
 A API ficará disponível em `http://localhost:3000`. A documentação Swagger fica em `/api-docs`.
 
+## Interface React
+
+Com a API em execução, abra outro terminal e inicie a interface:
+
+```sh
+npm run frontend:dev
+```
+
+A interface ficará disponível em `http://localhost:5173` e encaminha as chamadas de `/auth` e `/racas` para a API local. Para gerar os arquivos de produção, use `npm run frontend:build`.
+
 ## Autenticação
 
 Cadastre um usuário em `POST /auth/register` e faça login em `POST /auth/login`. Ambos retornam um JWT. Envie-o nas rotas protegidas no cabeçalho:
